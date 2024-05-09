@@ -1,3 +1,3 @@
 Here's a demo showing how it works:
 
-![TV showing a demo video](Videos/demo.mov)
+https://github.com/zlogic/hypno-toadface/wiki/Videos/demo.mov
